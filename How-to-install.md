@@ -1,16 +1,14 @@
-# How to install gitamine
-
-## Windows (.exe)
+# Windows (.exe)
 
 No installation is required. Just decompress the archive and launch `gitamine.exe`.
 
-## Linux (.exe, .deb, .rpm)
+# Linux (.exe, .deb, .rpm)
 
-### .exe
+## .exe
 
 No installation is required. Just decompress the archive and launch `gitamine`.
 
-### .deb
+## .deb
 
 ```
 sudo apt install ./gitamine_x.y.z_amd64.deb
@@ -18,7 +16,7 @@ sudo apt install ./gitamine_x.y.z_amd64.deb
 
 Where `x.y.z` is the version of gitamine you downloaded.
 
-### .rpm
+## .rpm
 
 Depending of your package manager:
 
@@ -34,9 +32,9 @@ sudo yum install ./gitamine_x.y.z_amd64.rpm
 
 Where `x.y.z` is the version of gitamine you downloaded.
 
-## Known issues on Linux
+# Known issues on Linux
 
-### Error with libcurl.so.4
+## Error with libcurl.so.4
 
 *Uncaught Error: libcurl.so.4: cannot open shared object file: No such file or directory*
 
